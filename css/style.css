@@ -98,7 +98,7 @@ button.primary-cta:hover {
 }
 
 #click, 
-.header-action label,
+.header_action label,
 .mobile_menu {
     display: none;
 }
@@ -1095,7 +1095,7 @@ label[for="click"] {
     cursor: pointer;
 }
 
-.header-action .close_btn {
+.header_action .close_btn {
     display: none;
 } 
 
@@ -1103,10 +1103,9 @@ label[for="click"] {
     display: none;
 }
 
-.header-action {
+.header_action {
     display: flex;
     align-items: center;
-    gap: 15px;
 }
 
 .mobile_menu {
@@ -1207,15 +1206,16 @@ header {
 }
 
 header .nav_logo h2 {
-    font-size: 1.4rem;
+    font-size: 1.8rem;
 }
 
-button.primary-cta {
-    padding: 7px 20px;
+
+button.primary-cta, button.secondary-cta {
+    padding: 10px 20px;
     font-size: 1rem;
 }
 
-.header-action label {
+.header_action label {
     font-size: 2.5rem;
 }
 
@@ -1263,6 +1263,11 @@ button.services_btn {
 
 
 @media (max-width: 375px) {
+
+header .nav_logo a img {
+    max-width: 30px;
+    
+}
 .service_image {
     height: 250px;
 }
@@ -1281,16 +1286,16 @@ header {
 }
 
 header .nav_logo h2 {
-    font-size: 1rem;
+    font-size: 1.3rem;
 }
 
 
-button.primary-cta, button.secondary-cta {
-    padding: 5px 10px;
-    font-size: 1rem;
+button.primary-cta {
+    padding: 10px;
+    font-size: .9rem;
 }
 
-.header-action label {
+.header_action label {
     font-size: 2rem;
 }
 
@@ -1351,4 +1356,3 @@ button.services_btn {
 }
 
 }
-
