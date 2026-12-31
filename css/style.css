@@ -1207,12 +1207,11 @@ header {
 }
 
 header .nav_logo h2 {
-    font-size: 1.5rem;
+    font-size: 1.4rem;
 }
 
-
-button.primary-cta, button.secondary-cta {
-    padding: 10px 20px;
+button.primary-cta {
+    padding: 7px 20px;
     font-size: 1rem;
 }
 
