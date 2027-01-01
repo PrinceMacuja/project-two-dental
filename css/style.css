@@ -99,7 +99,11 @@ button.primary-cta:hover {
 
 .header_action input,
 .header_action label,
-.header_action .mobile_menu {
+.header_action .mobile_menu,
+.header_action .mobile_menu li a,
+#click,
+label .menu_btn,
+label .close_btn {
     display: none;
 }
 
