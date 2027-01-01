@@ -1095,9 +1095,6 @@ header {
 
 header .bx-menu {
     display: inline-block;
-}
-header .header_action label[for="click"] {
-    display: flex;
     align-items: center;
     justify-content: center;
     width: 50px;
@@ -1105,6 +1102,15 @@ header .header_action label[for="click"] {
     font-size: 2.5rem;
     cursor: pointer;
 }
+/*header .header_action label[for="click"] {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 50px;
+    height: 50px;
+    font-size: 2.5rem;
+    cursor: pointer;
+}*/
 
 header .header_action .bx-x {
     display: none;
@@ -1147,6 +1153,12 @@ header .mobile_menu {
 
 #click:checked~label .close_btn {
     display: inline-block;
+    align-items: center;
+    justify-content: center;
+    width: 50px;
+    height: 50px;
+    font-size: 2.5rem;
+    cursor: pointer;
 }
 
 #click:checked~label .menu_btn {
