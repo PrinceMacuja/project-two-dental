@@ -1093,11 +1093,8 @@ header {
 
 @media (max-width: 768px) {
 
-header .header_action label,
-header .mobile_menu,
-header .bx-menu,
-header .bx-x {
-    display: block;
+header .bx-menu {
+    display: inline-block;
 }
 header .header_action label[for="click"] {
     display: flex;
@@ -1109,7 +1106,7 @@ header .header_action label[for="click"] {
     cursor: pointer;
 }
 
-.header_action .close_btn {
+header .header_action .bx-x {
     display: none;
 } 
 
@@ -1117,7 +1114,7 @@ header .header_action label[for="click"] {
     display: none;
 }
 
-.header_action {
+header .header_action {
     display: flex;
     align-items: center;
 }
