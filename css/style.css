@@ -1102,7 +1102,7 @@ header .bx-menu {
     font-size: 2.5rem;
     cursor: pointer;
 }
-/*header .header_action label[for="click"] {
+header .header_action label[for="click"] {
     display: flex;
     align-items: center;
     justify-content: center;
@@ -1110,7 +1110,7 @@ header .bx-menu {
     height: 50px;
     font-size: 2.5rem;
     cursor: pointer;
-}*/
+}
 
 header .header_action .bx-x {
     display: none;
