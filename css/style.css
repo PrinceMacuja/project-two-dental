@@ -1293,8 +1293,12 @@ button.services_btn {
 
 header .nav_logo a img {
     max-width: 30px;
-    
 }
+
+header .nav_logo h2 {
+    font-size: 1.5rem;
+}
+
 .service_image {
     height: 250px;
 }
