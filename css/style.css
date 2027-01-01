@@ -99,7 +99,9 @@ button.primary-cta:hover {
 
 #click, 
 .header_action label,
-.mobile_menu {
+.mobile_menu,
+.bx-menu,
+.bx-x  {
     display: none;
 }
 
