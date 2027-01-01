@@ -1082,13 +1082,15 @@ header {
     height: 120px;
 }
 
+}
+
 @media (max-width: 768px) {
 
 
 label[for="click"] {
     display: flex;
     align-items: center;
-    justify-content: center;   
+    justify-content: center;
     width: 50px;
     height: 50px;
     font-size: 2.5rem;
@@ -1194,7 +1196,7 @@ label[for="click"] {
 .contact_container {
     margin: 20px;
 }
-
+}
 
 
 
@@ -1258,6 +1260,7 @@ button.services_btn {
 .footer_logo a {
     align-items: center;
     justify-content: center;
+}
 }
 
 
