@@ -1093,16 +1093,7 @@ header {
 
 @media (max-width: 768px) {
 
-header .bx-menu {
-    display: inline-block;
-    align-items: center;
-    justify-content: center;
-    width: 50px;
-    height: 50px;
-    font-size: 2.5rem;
-    cursor: pointer;
-}
-header .header_action label[for="click"] {
+/*header .header_action label[for="click"] {
     display: flex;
     align-items: center;
     justify-content: center;
@@ -1110,7 +1101,7 @@ header .header_action label[for="click"] {
     height: 50px;
     font-size: 2.5rem;
     cursor: pointer;
-}
+}*/
 
 header .header_action .bx-x {
     display: none;
@@ -1146,6 +1137,17 @@ header .mobile_menu {
     color: var(--dark-color);
 }
 
+header .bx-menu {
+    display: inline-block;
+    align-items: center;
+    justify-content: center;
+    width: 50px;
+    height: 50px;
+    font-size: 2.5rem;
+    cursor: pointer;
+    vertical-align: middle;
+}
+
 #click:checked ~ .mobile_menu {
     visibility: visible;
     opacity: 1;
@@ -1159,6 +1161,7 @@ header .mobile_menu {
     height: 50px;
     font-size: 2.5rem;
     cursor: pointer;
+    vertical-align: middle;
 }
 
 #click:checked~label .menu_btn {
