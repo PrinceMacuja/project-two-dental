@@ -1146,7 +1146,7 @@ header .mobile_menu {
 }
 
 #click:checked~label .close_btn {
-    display: block;
+    display: inline-block;
 }
 
 #click:checked~label .menu_btn {
