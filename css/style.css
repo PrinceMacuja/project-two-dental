@@ -97,10 +97,9 @@ button.primary-cta:hover {
   box-shadow: 1px 1px 4px rgba(0, 0, 0, 1.0);
 }
 
-#click, 
 .header_action input,
 .header_action label,
-.mobile_menu {
+.header_action .mobile_menu {
     display: none;
 }
 
