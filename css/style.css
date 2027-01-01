@@ -97,13 +97,14 @@ button.primary-cta:hover {
     box-shadow: 1px 1px 4px rgba(0, 0, 0, 1.0);
 }
 
-#click, 
-.header_action label,
-.mobile_menu,
-.bx-menu,
-.bx-x  {
+header #click,
+header .header_action label,
+header .mobile_menu,
+header .bx-menu,
+header .bx-x {
     display: none;
 }
+
 
 .floating-nav {
     position: sticky;
@@ -1092,8 +1093,13 @@ header {
 
 @media (max-width: 768px) {
 
-
-label[for="click"] {
+header .header_action label,
+header .mobile_menu,
+header .bx-menu,
+header .bx-x {
+    display: block;
+}
+header .header_action label[for="click"] {
     display: flex;
     align-items: center;
     justify-content: center;
@@ -1116,7 +1122,7 @@ label[for="click"] {
     align-items: center;
 }
 
-.mobile_menu {
+header .mobile_menu {
     display: flex;
     flex-direction: column;
     align-items: flex-end;
