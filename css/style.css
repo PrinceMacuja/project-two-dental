@@ -92,14 +92,16 @@ button.primary-cta {
 }
 
 button.primary-cta:hover {
-  color: var(--accent-color);
-  background-color: var(--dark-color);
-  box-shadow: 1px 1px 4px rgba(0, 0, 0, 1.0);
+    color: var(--accent-color);
+    background-color: var(--dark-color);
+    box-shadow: 1px 1px 4px rgba(0, 0, 0, 1.0);
 }
 
 #click, 
 .header_action label,
-.mobile_menu {
+.mobile_menu,
+i.menu_btn.bx.bx-menu::before,
+i.cloese_btn.bx.bx-x::before {
     display: none;
 }
 
@@ -1080,6 +1082,10 @@ header {
 
 .contact_items {
     height: 120px;
+}
+
+.contact_items p {
+    overflow-wrap: anywhere;
 }
 
 }
